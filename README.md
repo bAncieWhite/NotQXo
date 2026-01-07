@@ -1,4 +1,4 @@
-# Gauteng Local Blog (Plain Static)
+# NotQxoWith (Plain Static)
 
 Quick start:
 
