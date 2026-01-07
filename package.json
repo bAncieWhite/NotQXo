@@ -1,0 +1,12 @@
+{
+  "name": "gauteng-local-blog",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "node build.js",
+    "start": "node build.js --watch"
+  },
+  "dependencies": {
+    "marked": "^5.1.1"
+  }
+}

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>{{title}} — Gauteng Local Blog</title>
+  <meta name="description" content="{{description}}" />
+
+  <!-- OpenGraph -->
+  <meta property="og:title" content="{{title}}" />
+  <meta property="og:description" content="{{description}}" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#00549A',
+            accent: '#FFB400'
+          }
+        }
+      }
+    }
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="stylesheet" href="/assets/css/style.css" />
+
+  <!-- Google Analytics (replace MEASUREMENT_ID) -->
+  <!--
+  <script async src="https://www.googletagmanager.com/gtag/js?id=MEASUREMENT_ID"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments)}
+    gtag('js', new Date());
+    gtag('config', 'MEASUREMENT_ID');
+  </script>
+  -->
+
+  <!-- Google AdSense (replace YOUR-ADSENSE-CLIENT) -->
+  <!-- <script data-ad-client="YOUR-ADSENSE-CLIENT" async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script> -->
+
+</head>
+<body>
+  <div class="site">
+    <header role="banner" class="site-header bg-white border-b">
+      <div class="wrap flex items-center justify-between py-4">
+        <h1 class="site-title text-xl font-semibold"><a href="/" class="text-current no-underline">Gauteng Local Blog</a></h1>
+        <nav role="navigation" aria-label="Main" class="main-nav">
+          <a href="/" class="ml-4 text-primary hover:underline focus:outline-none focus:ring-2 focus:ring-accent">Home</a>
+          <a href="/about.html" class="ml-4 text-primary hover:underline focus:outline-none focus:ring-2 focus:ring-accent">About</a>
+          <a href="/contact.html" class="ml-4 text-primary hover:underline focus:outline-none focus:ring-2 focus:ring-accent">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main role="main" class="wrap content">
+      {{content}}
+    </main>
+
+    <footer role="contentinfo" class="site-footer wrap">
+      <p>© 2026 Gauteng Local Blog — Targeting Gauteng, South Africa.</p>
+    </footer>
+  </div>
+
+  <!-- LocalBusiness JSON-LD (update with your real NAP) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Gauteng Local Blog",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "",
+      "addressLocality": "Gauteng",
+      "addressRegion": "Gauteng",
+      "postalCode": "",
+      "addressCountry": "ZA"
+    },
+    "telephone": "",
+    "url": "https://yourdomain.example"
+  }
+  </script>
+</body>
+</html>
