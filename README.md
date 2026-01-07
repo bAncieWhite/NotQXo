@@ -17,7 +17,7 @@ Analytics & Ads:
 
 Deploy (Netlify):
 
-[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/your-username/your-repo)
+[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/bAncieWhite/NotQXo)
 
 - Connect your GitHub repo to Netlify and set the build command to `npm run build` and the publish directory to `dist`.
 - In Netlify dashboard, add environment variables: `GA_MEASUREMENT_ID` and `ADSENSE_CLIENT` (leave blank in the repo).
@@ -31,4 +31,6 @@ Accessibility notes:
 Local SEO checklist:
 - Update LocalBusiness JSON-LD in `templates/base.html` with real NAP
 - Claim Google Business Profile and add local pages with `[Suburb], Gauteng` keywords
+
+Repository: https://github.com/bAncieWhite/NotQXo
 
